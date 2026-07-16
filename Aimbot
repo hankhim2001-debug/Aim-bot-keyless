@@ -1,0 +1,13 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
+local Window = Library.CreateLib("Aimbot hub", "DarkTheme")
+
+--Tab Main
+
+local Tab = Window:NewTab("Main")
+local Section = Tab:NewSection("Main for youtube")
+
+--bottons for tab Main
+
+Section:NewButton("Aimbot", "Aimbot gui", function()
+ loadstring(game:HttpGet('https://raw.githubusercontent.com/SmokerUI/M7Aim/main/beta.lua'))()
+end)
